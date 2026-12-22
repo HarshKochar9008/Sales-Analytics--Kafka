@@ -7,6 +7,11 @@ Test database connection and check if tables exist
 import psycopg2
 import pandas as pd
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Database configuration (same as dashboard)
 DB_CONFIG = {
     'host': 'localhost',
